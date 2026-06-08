@@ -1,0 +1,377 @@
+╔══════════════════════════════════════════════════════════════════╗
+║                  Pluralsight Report Generator                    ║
+╠══════════════════════════════════════════════════════════════════╣
+║                                                                  ║
+║  🔐 API Key de Pluralsight                                       ║
+║  ┌────────────────────────────────────────────────────────────┐ ║
+║  │ ************************************************           │ ║
+║  └────────────────────────────────────────────────────────────┘ ║
+║                                                                  ║
+║  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  ║
+║                                                                  ║
+║  📊 Tipos de Reporte                                             ║
+║                                                                  ║
+║  ☑ Reporte HTML                                                  ║
+║                                                                  ║
+║  ☑ Reporte CSV                                                   ║
+║                                                                  ║
+║  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  ║
+║                                                                  ║
+║            ┌──────────────────────────────┐                     ║
+║            │     Generar Reporte          │                     ║
+║            └──────────────────────────────┘                     ║
+║                                                                  ║
+║  [████████████████████████████████████████] (oculta por defecto)║
+║                                                                  ║
+║  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  ║
+║                                                                  ║
+║  📝 Listo para generar reportes                                  ║
+║                                                                  ║
+╚══════════════════════════════════════════════════════════════════╝
+
+ESTADO INICIAL (600x400 px)
+═══════════════════════════════════════════════════════════════════
+
+Elementos:
+1. Título de ventana: "Pluralsight Report Generator"
+2. Label: "🔐 API Key de Pluralsight"
+3. PasswordEntry: Campo de texto enmascarado
+4. Separator: Línea horizontal
+5. Label: "📊 Tipos de Reporte"
+6. Checkbox 1: "Reporte HTML" (✅ marcado)
+7. Checkbox 2: "Reporte CSV" (✅ marcado)
+8. Separator: Línea horizontal
+9. Button: "Generar Reporte" (habilitado)
+10. ProgressBar: Barra de progreso (oculta)
+11. Separator: Línea horizontal
+12. Label: "Listo para generar reportes"
+
+
+╔══════════════════════════════════════════════════════════════════╗
+║                  Pluralsight Report Generator                    ║
+╠══════════════════════════════════════════════════════════════════╣
+║                                                                  ║
+║  🔐 API Key de Pluralsight                                       ║
+║  ┌────────────────────────────────────────────────────────────┐ ║
+║  │ ************************************************           │ ║
+║  └────────────────────────────────────────────────────────────┘ ║
+║                                                                  ║
+║  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  ║
+║                                                                  ║
+║  📊 Tipos de Reporte                                             ║
+║                                                                  ║
+║  ☑ Reporte HTML                                                  ║
+║                                                                  ║
+║  ☑ Reporte CSV                                                   ║
+║                                                                  ║
+║  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  ║
+║                                                                  ║
+║            ┌──────────────────────────────┐                     ║
+║            │  Generar Reporte (disabled)  │                     ║
+║            └──────────────────────────────┘                     ║
+║                                                                  ║
+║  [▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓] (animada)           ║
+║                                                                  ║
+║  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  ║
+║                                                                  ║
+║  📝 Fetched 1000 results. Total so far: 1000                     ║
+║                                                                  ║
+╚══════════════════════════════════════════════════════════════════╝
+
+ESTADO: GENERANDO REPORTES
+═══════════════════════════════════════════════════════════════════
+
+Cambios:
+- Button: Deshabilitado (gris)
+- ProgressBar: Visible y animada
+- Label: Muestra progreso en tiempo real
+
+
+╔══════════════════════════════════════════════════════════════════╗
+║                  Pluralsight Report Generator                    ║
+╠══════════════════════════════════════════════════════════════════╣
+║                                                                  ║
+║  🔐 API Key de Pluralsight                                       ║
+║  ┌────────────────────────────────────────────────────────────┐ ║
+║  │ ************************************************           │ ║
+║  └────────────────────────────────────────────────────────────┘ ║
+║                                                                  ║
+║  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  ║
+║                                                                  ║
+║  📊 Tipos de Reporte                                             ║
+║                                                                  ║
+║  ☑ Reporte HTML                                                  ║
+║                                                                  ║
+║  ☑ Reporte CSV                                                   ║
+║                                                                  ║
+║  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  ║
+║                                                                  ║
+║            ┌──────────────────────────────┐                     ║
+║            │     Generar Reporte          │                     ║
+║            └──────────────────────────────┘                     ║
+║                                                                  ║
+║  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  ║
+║                                                                  ║
+║  📝 ✅ Reportes generados exitosamente! (1856 registros)         ║
+║                                                                  ║
+╚══════════════════════════════════════════════════════════════════╝
+
+       ┌──────────────────────────────────────────────┐
+       │              Éxito                           │
+       ├──────────────────────────────────────────────┤
+       │                                              │
+       │  Se generaron los siguientes reportes:       │
+       │                                              │
+       │  📄 CSV: reports/pluralsight_report_...csv   │
+       │  📄 HTML: reports/pluralsight_report_...html │
+       │                                              │
+       │                    [ OK ]                    │
+       │                                              │
+       └──────────────────────────────────────────────┘
+
+ESTADO: ÉXITO
+═══════════════════════════════════════════════════════════════════
+
+Cambios:
+- Button: Habilitado nuevamente
+- ProgressBar: Oculta
+- Label: Mensaje de éxito
+- Dialog: Muestra rutas de archivos generados
+
+
+╔══════════════════════════════════════════════════════════════════╗
+║                  Pluralsight Report Generator                    ║
+╠══════════════════════════════════════════════════════════════════╣
+║                                                                  ║
+║  🔐 API Key de Pluralsight                                       ║
+║  ┌────────────────────────────────────────────────────────────┐ ║
+║  │                                                            │ ║
+║  └────────────────────────────────────────────────────────────┘ ║
+║                                                                  ║
+║  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  ║
+║                                                                  ║
+║  📊 Tipos de Reporte                                             ║
+║                                                                  ║
+║  ☐ Reporte HTML                                                  ║
+║                                                                  ║
+║  ☐ Reporte CSV                                                   ║
+║                                                                  ║
+║  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  ║
+║                                                                  ║
+║            ┌──────────────────────────────┐                     ║
+║            │     Generar Reporte          │                     ║
+║            └──────────────────────────────┘                     ║
+║                                                                  ║
+║  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  ║
+║                                                                  ║
+║  📝 Listo para generar reportes                                  ║
+║                                                                  ║
+╚══════════════════════════════════════════════════════════════════╝
+
+       ┌──────────────────────────────────────────────┐
+       │              Error                           │
+       ├──────────────────────────────────────────────┤
+       │                                              │
+       │  ⚠️ Selecciona al menos un tipo de reporte   │
+       │                                              │
+       │                    [ OK ]                    │
+       │                                              │
+       └──────────────────────────────────────────────┘
+
+ESTADO: ERROR - Sin checkboxes seleccionados
+═══════════════════════════════════════════════════════════════════
+
+Validación:
+- Si no hay checkboxes marcados
+- Muestra diálogo de error
+- No inicia la generación
+
+
+╔══════════════════════════════════════════════════════════════════╗
+║                  Pluralsight Report Generator                    ║
+╠══════════════════════════════════════════════════════════════════╣
+║                                                                  ║
+║  🔐 API Key de Pluralsight                                       ║
+║  ┌────────────────────────────────────────────────────────────┐ ║
+║  │                                                            │ ║
+║  └────────────────────────────────────────────────────────────┘ ║
+║                                                                  ║
+║  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  ║
+║                                                                  ║
+║  📊 Tipos de Reporte                                             ║
+║                                                                  ║
+║  ☑ Reporte HTML                                                  ║
+║                                                                  ║
+║  ☑ Reporte CSV                                                   ║
+║                                                                  ║
+║  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  ║
+║                                                                  ║
+║            ┌──────────────────────────────┐                     ║
+║            │     Generar Reporte          │                     ║
+║            └──────────────────────────────┘                     ║
+║                                                                  ║
+║  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━  ║
+║                                                                  ║
+║  📝 Listo para generar reportes                                  ║
+║                                                                  ║
+╚══════════════════════════════════════════════════════════════════╝
+
+       ┌──────────────────────────────────────────────┐
+       │              Error                           │
+       ├──────────────────────────────────────────────┤
+       │                                              │
+       │  ⚠️ Por favor ingresa tu API Key             │
+       │                                              │
+       │                    [ OK ]                    │
+       │                                              │
+       └──────────────────────────────────────────────┘
+
+ESTADO: ERROR - API Key vacía
+═══════════════════════════════════════════════════════════════════
+
+Validación:
+- Si el campo de API Key está vacío
+- Muestra diálogo de error
+- No inicia la generación
+
+
+COLORES Y ESTILO
+═══════════════════════════════════════════════════════════════════
+
+Fyne usa el tema del sistema operativo por defecto:
+
+Mac:
+- Tema claro/oscuro según preferencias del sistema
+- Fuente: San Francisco
+- Colores nativos de macOS
+
+Windows:
+- Tema claro/oscuro según preferencias del sistema
+- Fuente: Segoe UI
+- Colores nativos de Windows
+
+Elementos:
+- Labels: Color de texto del sistema
+- Entries: Fondo blanco/gris según tema
+- Buttons: Color de acento del sistema (azul)
+- Checkboxes: Color de acento cuando marcados
+- ProgressBar: Color de acento animado
+- Separators: Línea gris sutil
+
+
+INTERACCIONES
+═══════════════════════════════════════════════════════════════════
+
+1. Campo API Key:
+   - Click: Cursor de texto
+   - Typing: Muestra asteriscos (****)
+   - Paste: Funciona normalmente
+   - Copy: Copia el texto real (no asteriscos)
+
+2. Checkboxes:
+   - Click: Alterna entre marcado/desmarcado
+   - Estado inicial: Ambos marcados
+   - Mínimo: Al menos uno debe estar marcado
+
+3. Botón Generar:
+   - Click: Valida y genera reportes
+   - Durante generación: Deshabilitado (gris)
+   - Después: Habilitado nuevamente
+
+4. Barra de Progreso:
+   - Animación continua (infinita)
+   - Solo visible durante generación
+   - Color del tema del sistema
+
+5. Label de Estado:
+   - Actualización en tiempo real
+   - Muestra progreso de fetch
+   - Muestra estado de generación
+   - Muestra resultado final
+
+
+TAMAÑO Y POSICIONAMIENTO
+═══════════════════════════════════════════════════════════════════
+
+Ventana:
+- Ancho: 600 px
+- Alto: 400 px
+- Redimensionable: Sí
+- Tamaño mínimo: 500x350 px
+
+Padding:
+- Contenedor principal: 20px en todos los lados
+- Entre elementos: 10px vertical
+
+Elementos:
+- Labels: Altura automática
+- Entries: 40px altura
+- Checkboxes: 30px altura
+- Button: 50px altura, centrado
+- ProgressBar: 30px altura
+- Separators: 1px altura
+
+
+ACCESIBILIDAD
+═══════════════════════════════════════════════════════════════════
+
+- Tab navigation: Funciona entre todos los elementos
+- Enter en campo API Key: No hace nada (debe hacer click en botón)
+- Espacio en checkboxes: Alterna estado
+- Enter en botón: Genera reportes
+- Screen readers: Compatible (Fyne soporta accesibilidad)
+- Alto contraste: Respeta configuración del sistema
+- Tamaño de fuente: Respeta configuración del sistema
+
+
+MENSAJES DE ESTADO
+═══════════════════════════════════════════════════════════════════
+
+Inicial:
+"Listo para generar reportes"
+
+Durante fetch:
+"Obteniendo datos de Pluralsight..."
+"Fetched 1000 skill assessment results. Total so far: 1000"
+"Fetched 856 skill assessment results. Total so far: 1856"
+
+Durante generación CSV:
+"Generando reporte CSV..."
+
+Durante generación HTML:
+"Generando reporte HTML..."
+
+Éxito:
+"✅ Reportes generados exitosamente! (1856 registros)"
+
+Error:
+"Error: [mensaje específico del error]"
+
+
+DIÁLOGOS
+═══════════════════════════════════════════════════════════════════
+
+Error - API Key vacía:
+Título: "Error"
+Mensaje: "Por favor ingresa tu API Key"
+Botón: "OK"
+
+Error - Sin checkboxes:
+Título: "Error"
+Mensaje: "Selecciona al menos un tipo de reporte"
+Botón: "OK"
+
+Error - API:
+Título: "Error"
+Mensaje: [Mensaje específico del error de API]
+Botón: "OK"
+
+Éxito:
+Título: "Éxito"
+Mensaje: "Se generaron los siguientes reportes:\n\n📄 CSV: reports/...\n📄 HTML: reports/..."
+Botón: "OK"
+
+Sin resultados:
+Título: "Sin resultados"
+Mensaje: "No se encontraron evaluaciones de habilidades."
+Botón: "OK"

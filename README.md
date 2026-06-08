@@ -1,6 +1,36 @@
 # Pluralsight User and Skill Assessment Report Generator (Go)
 
-This Go program generates a CSV report of all users with their skill assessment results from Pluralsight using the GraphQL API.
+This Go program generates CSV and HTML reports of all users with their skill assessment results from Pluralsight using the GraphQL API.
+
+## 🎨 NEW: GUI Version Available!
+
+We now offer a **cross-platform GUI application** that works on both Mac and Windows!
+
+**Features:**
+- 🔐 Masked API Key input for security
+- ☑️ Checkboxes to select report types (HTML and CSV)
+- 📊 Real-time progress indicator
+- 🎯 User-friendly interface
+
+**Quick Start:**
+- See [`QUICKSTART.md`](QUICKSTART.md) for installation instructions
+- See [`README_GUI.md`](README_GUI.md) for detailed documentation
+- See [`GUI_FEATURES.md`](GUI_FEATURES.md) for feature details
+
+**To build the GUI:**
+```bash
+# Mac/Linux
+./build.sh
+
+# Windows
+build.bat
+```
+
+---
+
+## CLI Version (Original)
+
+This is the command-line version that generates reports using environment variables.
 
 ## Required Fields
 
@@ -65,7 +95,9 @@ go build -o pluralsight-report
 
 ## Output
 
-The program will generate a CSV file named `pluralsight_report_YYYYMMDD_HHMMSS.csv` in the current directory with all the user and skill assessment data.
+The program will generate two files in the `reports/` directory:
+- **CSV Report**: `pluralsight_report_YYYYMMDD_HHMMSS.csv` - Tabular data for Excel/analysis
+- **HTML Report**: `pluralsight_report_YYYYMMDD_HHMMSS.html` - Interactive dashboard with charts and filters
 
 ## Notes
 
@@ -83,4 +115,9 @@ The program will generate a CSV file named `pluralsight_report_YYYYMMDD_HHMMSS.c
 
 ## Dependencies
 
+### CLI Version
 - github.com/joho/godotenv v1.5.1 - For loading environment variables from .env files
+
+### GUI Version
+- fyne.io/fyne/v2 v2.4.5 - Cross-platform GUI framework
+- github.com/joho/godotenv v1.5.1 - For loading environment variables (optional in GUI)
