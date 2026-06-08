@@ -12,7 +12,6 @@ import (
 	"strconv"
 	"time"
 
-	"fyne.io/fyne/v2"
 	"fyne.io/fyne/v2/app"
 	"fyne.io/fyne/v2/container"
 	"fyne.io/fyne/v2/dialog"
@@ -1038,8 +1037,7 @@ func main() {
 	progressBar := widget.NewProgressBarInfinite()
 	progressBar.Hide()
 
-	var generateButton *widget.Button
-	generateButton = widget.NewButton("Generar Reporte", func() {
+	generateButton := widget.NewButton("Generar Reporte", func() {
 		apiKey := apiKeyEntry.Text
 		if apiKey == "" {
 			dialog.ShowError(fmt.Errorf("Por favor ingresa tu API Key"), myWindow)
@@ -1135,3 +1133,4 @@ func main() {
 	myWindow.SetContent(container.NewPadded(content))
 	myWindow.ShowAndRun()
 }
+

@@ -1,6 +1,7 @@
 .env
 *.csv
 *.html
+*.zip
 
 # Binaries
 PluralsightReportGenerator

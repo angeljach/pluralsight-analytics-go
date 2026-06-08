@@ -37,7 +37,7 @@ REM Build the application
 echo Building for Windows...
 go build -o PluralsightReportGenerator.exe main_gui.go
 
-if %ERRORLEVEL% EQ 0 (
+if %ERRORLEVEL% EQU 0 (
     echo.
     echo ========================================
     echo Build successful!
